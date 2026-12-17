@@ -314,13 +314,13 @@
           "rewarded": {
             "enabled": true,
             "show_for_free_users": true,
-            "show_for_premium_users": true,
-            "show_for_trial_users": true,
-            "android_id": "YOUR_ADMOB_REWARDED_ANDROID_ID",
-            "ios_id": "YOUR_ADMOB_REWARDED_IOS_ID",
+            "show_for_premium_users": false,
+            "show_for_trial_users": false,
+            "android_id": "ca-app-pub-8952334440360398/8077040683",
+            "ios_id": "ca-app-pub-8952334440360398/8077040683",
             "test_android_id": "ca-app-pub-3940256099942544/5224354917",
             "test_ios_id": "ca-app-pub-3940256099942544/1712485313",
-            "daily_limit_free": 5,
+            "daily_limit_free": 10,
             "daily_limit_trial": 8,
             "daily_limit_premium": 10,
             "rewards": {
